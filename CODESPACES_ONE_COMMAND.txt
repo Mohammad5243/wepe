@@ -1,0 +1,24 @@
+SAFFRON & SAGE — real food photography update
+
+1) Create a public GitHub repository named saffron-sage-recipe-discovery
+2) Upload SAFFRON_SAGE_Real_Photos_GitHub_Ready.zip to the repository and create a Codespace
+3) Paste this ONE command in Codespaces Terminal:
+
+unzip -oq SAFFRON_SAGE_Real_Photos_GitHub_Ready.zip && rm -f SAFFRON_SAGE_Real_Photos_GitHub_Ready.zip && bash scripts/install-and-publish.sh
+
+It will download 12 credited real food photographs from Unsplash, verify the
+project, install npm dependencies, build React, commit and push to GitHub.
+If a photo fails, the script stops without pushing. Run the command again
+or download the failed photo using its source link in PHOTO-CREDITS.md.
+
+Then deploy on Render using:
+Type: Static Site
+Repository: saffron-sage-recipe-discovery
+Branch: main
+Root Directory: blank
+Build Command: npm install && npm run build
+Publish Directory: dist
+Rewrite: /* -> /index.html
+
+Remember: different GitHub accounts for all three team members and genuine
+commits by each; fill submission-links.txt with actual GitHub/Render/commit URL.

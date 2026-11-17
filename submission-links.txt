@@ -1,0 +1,22 @@
+SAFFRON & SAGE — MILESTONE 1 SUBMISSION DETAILS
+
+Course: Web Applications Programming and Engineering
+Project: Saffron & Sage — Recipe Discovery Website
+Milestone: React SPA Prototype (10 marks)
+
+STUDENT INFORMATION (CONFIRMED)
+Student 1 full name: Khalid Naji
+Student 1 ID: 2233304
+Student 2 full name: Abd Alrahman Kayed
+Student 2 ID: 2435850
+Student 3 full name: Mohammed Alshafee
+Student 3 ID: 2439298
+
+GITHUB AND DEPLOYMENT (COMPLETE AFTER PUBLISHING)
+Public GitHub repository URL: [PASTE REAL PUBLIC REPOSITORY URL]
+Submitted Git commit hash: [PASTE EXACT COMMIT HASH]
+Render Static Site URL: [PASTE LIVE WEBSITE URL]
+
+The ZIP source must correspond to the above Git commit.
+Each student must make identifiable contributions in the shared repository.
+Do not submit placeholder links as if they were published URLs.

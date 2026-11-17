@@ -1,0 +1,34 @@
+PROJECT NAME
+Saffron & Sage - Recipe Discovery Website
+
+GITHUB REPOSITORY NAME
+saffron-sage-recipe-discovery
+
+GITHUB DESCRIPTION
+A responsive React recipe discovery website featuring twelve original recipes, live search, meal-category filtering, sorting, reusable components and mobile-friendly layouts. WAPE Milestone 1.
+
+VISIBILITY
+Public
+
+DEFAULT BRANCH
+main
+
+INITIAL COMMIT MESSAGE
+Add Saffron and Sage React recipe discovery prototype
+
+TEAM
+Khalid Naji - 2233304
+Abd Alrahman Kayed - 2435850
+Mohammed Alshafee - 2439298
+
+RENDER
+Type: Static Site
+Service Name: saffron-sage-recipe-discovery
+Branch: main
+Root Directory: (leave blank)
+Build Command: npm install && npm run build
+Publish Directory: dist
+Rewrite: /*  ->  /index.html
+
+IMPORTANT
+Fill real GitHub URL, commit SHA and deployed Render URL in submission-links.txt after publishing.

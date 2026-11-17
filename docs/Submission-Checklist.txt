@@ -1,0 +1,21 @@
+SAFFRON & SAGE | MILESTONE 1 SUBMISSION CHECKLIST
+
+[x] Record student names and IDs in the report, About page, README and submission-links.txt
+[x] Confirm 2 or 3 students in the group
+[ ] Install dependencies using npm install
+[ ] Run npm run dev and visit every page
+[ ] Test combined search plus category filtering and sorting
+[ ] Verify mobile, tablet and desktop layouts
+[ ] Verify login and registration forms show prototype-only feedback
+[ ] Run npm run build and check for errors
+[ ] Create a single shared public GitHub repository
+[ ] Have every student make meaningful contributions from their own accounts
+[ ] Deploy the React front end on Render as a Static Site
+[ ] Test deployed /, /login, /register and /about directly
+[ ] Record public repository URL, commit hash and deployed URL in submission-links.txt
+[ ] Review and update AI-USE.md so it matches the team's actual workflow
+[ ] Confirm the ZIP matches the final Git commit and excludes node_modules and .env
+[ ] Submit the required ZIP and documentation via Moodle before the deadline
+
+Due date from course handout: Saturday 21 November 2026 at 11:59 PM
+Milestone 1 value: 10 course marks
