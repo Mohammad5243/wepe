@@ -1,27 +1,27 @@
 SAFFRON & SAGE — MILESTONE 1 SUBMISSION DETAILS
 
-Course: Web Applications Programming and Engineering
-Project: Saffron & Sage — Recipe Discovery Website
+Course: Web Applications Programming and Engineering  
+Project: Saffron & Sage — Recipe Discovery Website  
 Milestone: React SPA Prototype (10 marks)
 
-STUDENT INFORMATION (CONFIRMED)
-Student 1 full name: Khalid Naji
+STUDENT INFORMATION
+
+Student 1 full name: Khalid Naji  
 Student 1 ID: 2233304
-Student 2 full name: Abd Alrahman Kayed
+
+Student 2 full name: Abd Alrahman Kayed  
 Student 2 ID: 2435850
-Student 3 full name: Mohammed Alshafee
+
+Student 3 full name: Mohammed Alshafee  
 Student 3 ID: 2439298
 
-GITHUB AND DEPLOYMENT (COMPLETE AFTER PUBLISHING)
-Public GitHub repository URL: [PASTE REAL PUBLIC REPOSITORY URL]
-Submitted Git commit hash: [PASTE EXACT COMMIT HASH]
-Render Static Site URL: [PASTE LIVE WEBSITE URL]
+GITHUB AND DEPLOYMENT
 
-Public GitHub repository URL:
+Public GitHub repository URL:  
 https://github.com/Mohammad5243/wepe
 
-Submitted Git commit hash e12d480e3d286f37839fd79af4eda6a6abcd1a9f
+Submitted Git commit hash:  
+539f6a77db6b6a1309ef5814a0501e5e9886826f
 
-
-Render Static Site URL:
+Render Static Site URL:  
 https://wepe-xwp3.onrender.com/
