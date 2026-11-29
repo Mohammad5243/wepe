@@ -35,7 +35,6 @@ Node.js 20 or newer is recommended.
 
 ```bash
 npm install
-python3 scripts/install_real_photos.py
 npm run verify
 npm run dev
 ```
