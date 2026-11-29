@@ -21,7 +21,7 @@ Saffron & Sage is a responsive recipe discovery website developed with React and
 - Responsive layout for narrow mobile, tablet and desktop screens
 - Recipe details, ingredient lists, preparation steps, saved recipes, empty-result feedback and accessible form labels
 - Login and registration **placeholder forms only**, as required for Milestone 1
-- Licensed real-world food photographs downloaded locally to `public/photos/`; the original SVG artwork remains as a fallback. Photo credits are documented in `PHOTO-CREDITS.md`.
+-Recipe artwork is provided using local SVG files in public/artwork/. These SVG files serve as the visual assets for the recipes.
 
 There is no server, database, real account creation or authentication in Milestone 1. Those features are reserved for the later full-stack milestone.
 
@@ -35,7 +35,6 @@ Node.js 20 or newer is recommended.
 
 ```bash
 npm install
-python3 scripts/install_real_photos.py
 npm run verify
 npm run dev
 ```

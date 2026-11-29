@@ -13,7 +13,10 @@ Significant assistance was provided by ChatGPT for the initial React source code
 
 The student team is responsible for reviewing and understanding the code, testing its behavior, completing any changes, making meaningful individual GitHub contributions and demonstrating the delivered application. This declaration should be updated to accurately reflect the team's actual work prior to submission.
 
-This source package does not claim a verified deployment or individual GitHub contributions. The team must verify the deployment URL and commit history, and update the submission files to reflect the work actually completed.
+The application has been successfully deployed on Render:
+https://wepe-xwp3.onrender.com/
+
+The team should verify individual GitHub contributions against the actual commit history and ensure that each student's contribution is accurately represented.. The team must verify the deployment URL and commit history, and update the submission files to reflect the work actually completed.
 
 ## Real-photo and content update
 
