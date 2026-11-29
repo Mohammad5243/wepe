@@ -21,7 +21,7 @@ Public GitHub repository URL:
 https://github.com/Mohammad5243/wepe
 
 Submitted Git commit hash:  
-539f6a77db6b6a1309ef5814a0501e5e9886826f
+Be58538f37e114772d85302826045f6a4a58d960
 
 Render Static Site URL:  
 https://wepe-xwp3.onrender.com/
