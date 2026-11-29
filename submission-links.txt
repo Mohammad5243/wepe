@@ -17,6 +17,11 @@ Public GitHub repository URL: [PASTE REAL PUBLIC REPOSITORY URL]
 Submitted Git commit hash: [PASTE EXACT COMMIT HASH]
 Render Static Site URL: [PASTE LIVE WEBSITE URL]
 
-The ZIP source must correspond to the above Git commit.
-Each student must make identifiable contributions in the shared repository.
-Do not submit placeholder links as if they were published URLs.
+Public GitHub repository URL:
+https://github.com/Mohammad5243/wepe
+
+Submitted Git commit hash e12d480e3d286f37839fd79af4eda6a6abcd1a9f
+
+
+Render Static Site URL:
+https://wepe-xwp3.onrender.com/
