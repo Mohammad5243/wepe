@@ -14,12 +14,13 @@ import {
 import RecipeCard from '../components/RecipeCard.jsx';
 import RecipeModal from '../components/RecipeModal.jsx';
 
-export default function Discover({ saved, savedOnly, onSave, onResetSaved }) {
+export default function Discover({ saved, savedOnly, onSave, onResetSaved, user }) {
   const [recipes, setRecipes] = useState(recipeData);
   const [search, setSearch] = useState('');
   const [category, setCategory] = useState('All recipes');
   const [sort, setSort] = useState('featured');
   const [activeRecipe, setActiveRecipe] = useState(null);
+const [editingRecipe, setEditingRecipe] = useState(null);
 const [newRecipe, setNewRecipe] = useState({
   title: '',
   description: '',
@@ -126,6 +127,34 @@ const handleAddRecipe = async (e) => {
   } catch (error) {
     alert('Could not connect to the server');
   }
+};
+const handleDeleteRecipe = async (id) => {
+  if (!window.confirm('Are you sure you want to delete this recipe?')) return;
+
+  try {
+    const response = await fetch(
+      `https://saffron-sage-backend-zeym.onrender.com/api/recipes/${id}`,
+      {
+        method: 'DELETE',
+        credentials: 'include'
+      }
+    );
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      alert(data.message || 'Failed to delete recipe');
+      return;
+    }
+
+    setRecipes(prev => prev.filter(recipe => recipe.id !== id));
+    alert('Recipe deleted successfully!');
+  } catch (error) {
+    alert('Could not connect to the server');
+  }
+};
+const handleEditRecipe = (recipe) => {
+  setEditingRecipe(recipe);
 };
 
   const clear = () => {
@@ -349,7 +378,10 @@ const handleAddRecipe = async (e) => {
                   index={index}
                   onOpen={setActiveRecipe}
                   onSave={onSave}
+onDelete={handleDeleteRecipe}
+onEdit={handleEditRecipe}
                   isSaved={saved.includes(recipe.id)}
+isOwner={!!user && (recipe.createdBy?._id === user._id || recipe.createdBy === user._id)}
                 />
               ))}
             </div>

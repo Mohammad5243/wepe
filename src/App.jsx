@@ -22,8 +22,10 @@ export default function App() {
       credentials: 'include'
     })
       .then(response => response.json())
-      .then(data => setUser(data.success ? data.user : null))
-      .catch(() => setUser(null));
+      .then(data => {
+  console.log('Logged in user:', data);
+  setUser(data.success ? data.user : null);
+})      .catch(() => setUser(null));
   }, [location.pathname]);
 
   const onSave = id => {
@@ -72,6 +74,7 @@ export default function App() {
               savedOnly={savedOnly}
               onSave={onSave}
               onResetSaved={onResetSaved}
+user={user}
             />
           }
         />
