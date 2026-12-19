@@ -1,99 +1,181 @@
 # Saffron & Sage
 
-**Recipe Discovery Website | WAPE Semester Group Project | Milestone 1**
+**Recipe Discovery Website | WAPE Semester Group Project**
 
-Saffron & Sage is a responsive recipe discovery website developed with React and Vite. Visitors can explore twelve sample recipes, search by title or ingredient, filter by meal category and sort the filtered results by cooking time, servings or name. A recipe details dialog displays ingredients and preparation steps. The application also includes a saved-recipes view maintained in React state.
+Saffron & Sage is a full-stack recipe discovery website built with React, Vite, Express, Node.js, and MongoDB.
 
-## Project team
+Users can register, log in, browse recipes, search and filter recipes, save recipes, and create, edit, and delete recipes. Recipe data is stored in MongoDB through the backend API.
+
+## Project Team
 
 | Student | University ID |
-| --- | --- |
+|---|---|
 | Khalid Naji | 2233304 |
 | Abd Alrahman Kayed | 2435850 |
 | Mohammed Alshafee | 2439298 |
 
-## Milestone 1 functionality
+## Main Features
 
-- React single-page application with React Router routes `/`, `/login`, `/register`, and `/about`
-- Reusable functional components, React hooks, props and shared navigation
-- Twelve structured recipe records from `src/data/recipes.js`, initialized in component state
-- Live text search and category filter applied together with sorting to the **same result set**
-- Responsive layout for narrow mobile, tablet and desktop screens
-- Recipe details, ingredient lists, preparation steps, saved recipes, empty-result feedback and accessible form labels
-- Login and registration **placeholder forms only**, as required for Milestone 1
--Recipe artwork is provided using local SVG files in public/artwork/. These SVG files serve as the visual assets for the recipes.
+- User registration and login.
+- Password hashing and session-based authentication.
+- Recipe browsing and details.
+- Search by recipe title or ingredient.
+- Category filtering and sorting.
+- Create new recipes.
+- Edit and delete recipes.
+- MongoDB persistent recipe storage.
+- Server-side authentication and recipe ownership checks.
+- Responsive interface for desktop and mobile.
+- Saved recipes and user feedback states.
 
-There is no server, database, real account creation or authentication in Milestone 1. Those features are reserved for the later full-stack milestone.
+## Technology Stack
 
-## Tech stack
+**Frontend**
+- React
+- Vite
+- React Router
+- JavaScript
+- CSS
+- Lucide Icons
 
-React 18, React Router 6, Vite 6, JavaScript, CSS and Lucide icons.
+**Backend**
+- Node.js
+- Express
+- MongoDB
+- Mongoose
+- Session-based authentication
 
-## Local setup
+## Project Structure
 
-Node.js 20 or newer is recommended.
+```text
+public/
+  artwork/
+  photos/
+
+src/
+  components/
+  data/
+  pages/
+  App.jsx
+  styles.css
+
+server/
+  models/
+  routes/
+  middleware/
+  server.js
+
+README.md
+AI-USE.md
+PHOTO-CREDITS.md
+submission-links.txt
+```
+
+## Local Setup
+
+### 1. Install frontend dependencies
 
 ```bash
 npm install
-npm run verify
+```
+
+### 2. Start the frontend
+
+```bash
 npm run dev
 ```
 
-Vite prints a local URL, normally `http://localhost:5173`.
+The frontend normally runs at:
 
-To check the production build:
+`http://localhost:5173`
+
+### 3. Configure the backend
+
+Open the `server` directory and install its dependencies:
+
+```bash
+cd server
+npm install
+```
+
+Configure the backend environment variables in a local `.env` file. Required settings include:
+
+- `MONGODB_URI`
+- `SESSION_SECRET`
+- `CLIENT_URL`
+- `NODE_ENV`
+
+Do not upload `.env` files or secrets to GitHub.
+
+### 4. Start the backend
+
+```bash
+npm run dev
+```
+
+The backend normally runs at:
+
+`http://localhost:5000`
+
+## Deployment
+
+**Frontend (Render):**
+
+https://wepe-xwp3.onrender.com/
+
+**Backend (Render):**
+
+https://saffron-sage-backend-zeym.onrender.com/
+
+**Backend health endpoint:**
+
+https://saffron-sage-backend-zeym.onrender.com/api/health
+
+The frontend communicates with the deployed backend API. Production environment variables and database configuration are maintained in the deployment services.
+
+## Testing
+
+The application should be tested for:
+
+- User registration and login.
+- Creating a recipe.
+- Editing a recipe.
+- Deleting a recipe.
+- Recipe persistence after refreshing the page.
+- Search, filtering, and sorting.
+- Backend availability and frontend-backend communication.
+
+A successful production build can be checked using:
 
 ```bash
 npm run build
-npm run preview
 ```
 
-`npm run verify` performs a dependency-free structural check of local recipe records, assets and expected project files. It does not replace manual browser testing.
+## GitHub Collaboration
 
-## Project structure
+The project is maintained in the following repository:
 
-```text
-public/artwork/        Fallback SVG recipe artwork
-public/photos/         Locally downloaded JPG food photographs
-src/components/       Header, RecipeCard, RecipeModal
-src/data/recipes.js   Twelve locally stored recipes
-src/pages/            Discover, Auth and About
-src/App.jsx           Routes and shared application layout
-src/styles.css        Responsive styles
-scripts/verify-project.mjs
-scripts/publish-to-github.sh
-docs/                 Academic report and checklist
-render.yaml           Optional Render static blueprint
-submission-links.txt  Student details and deployment link fields
-AI-USE.md             Required declaration of significant AI assistance
-```
+https://github.com/Mohammad5243/wepe
 
-## GitHub collaboration
+Individual contributions must be described accurately and supported by the actual Git commit history. All team members should be able to explain and demonstrate their work.
 
-Create **one public GitHub repository** for the group. Each team member must use a separate GitHub account and contribute genuine, identifiable changes across the development process. The team must be able to explain its code and demonstrate the application. Add accurate contribution summaries to the final submission after completing the work; no individual contributions are claimed merely by including a student's name here.
+## Moodle Submission
 
-Recommended repository name: `saffron-sage-recipe-discovery`.
+The submission ZIP should contain the project source code and required documentation.
 
-## Deployment to Render
+Exclude:
 
-1. Upload the project files at the **repository root**, alongside `package.json` and `index.html`.
-2. In Render choose **New → Static Site** and connect the GitHub repository.
-3. Branch: `main`.
-4. Root directory: leave blank.
-5. Build command: `npm install && npm run build`.
-6. Publish directory: `dist`.
-7. Add a **Rewrite** from `/*` to `/index.html` for direct access to React Router pages (unless already configured via blueprint).
-8. Test the homepage, `/login`, `/register`, `/about`, combined filters and sorting on both desktop and mobile.
-9. Copy the actual public GitHub URL, complete commit SHA and live Render URL into `submission-links.txt`.
+- `node_modules`
+- Build output such as `dist`
+- `.env` files
+- `.git` directory
 
-See `DEPLOY_GUIDE_AR.md` for Arabic step-by-step instructions.
+Include the completed `submission-links.txt`, `README.md`, and `AI-USE.md`.
 
-## Moodle submission
+## AI Assistance
 
-Submit a ZIP archive of the exact source code revision in GitHub, without `node_modules`, build output, local `.env` files or a `.git` directory. Include the completed `submission-links.txt`, `README.md`, and `AI-USE.md` as required by the original assignment. The academic report in `docs/` is an additional project document.
+Significant AI assistance during development is documented in `AI-USE.md`.
 
-**Submission note:** Verify the real GitHub contribution history, published Render URL, production build and browser tests before submitting. Record actual results in `submission-links.txt` rather than treating the presence of configuration files as proof of deployment.
+## Photo Credits
 
-## Photographic upgrade
-
-The website now uses **actual food photography**, rather than illustrations, when the JPG assets are installed. In a GitHub Codespace, run `python3 scripts/install_real_photos.py` before `npm run build`; then commit the resulting `public/photos/*.jpg` assets. Source photos, photographers and license details are documented in [PHOTO-CREDITS.md](PHOTO-CREDITS.md). The original SVGs remain fallback graphics if a download is missing. Recipes are instructional sample records with measured ingredients and practical preparation steps; all times are estimates and no user review claims are made.
+Food photography sources and license information are documented in `PHOTO-CREDITS.md`.
