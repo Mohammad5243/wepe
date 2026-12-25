@@ -179,3 +179,5 @@ Significant AI assistance during development is documented in `AI-USE.md`.
 ## Photo Credits
 
 Food photography sources and license information are documented in `PHOTO-CREDITS.md`.
+
+Project documentation updated by Khaled Naji.
